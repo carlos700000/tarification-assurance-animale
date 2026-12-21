@@ -1,16 +1,14 @@
 # Données
 
-Le notebook attend un fichier **`Dalma_enrichi.xlsx`** placé dans ce dossier (ou à la racine du projet, selon le chemin utilisé dans le notebook).
+Le notebook lit le fichier **`Dalma_enrichi.xlsx`**, présent dans ce dossier. Selon le chemin utilisé dans le notebook, il peut être nécessaire d'adapter la ligne de lecture (`data/Dalma_enrichi.xlsx` plutôt que `Dalma_enrichi.xlsx`).
 
-Ce fichier n'est pas versionné dans le dépôt.
-
-## Format attendu
-
-Le classeur contient deux feuilles :
+## Contenu du classeur
 
 | Feuille | Contenu |
 |---|---|
 | `claims_enrichi` | Dataset principal : 2 616 sinistres × 34 variables (variables originales + features enrichies). |
+| `dictionnaire_variables` | Description de chacune des 34 variables (type, format, source, notes métier). |
+| `racier_races` | Racier : groupe de risque, montant moyen et part d'accidents par race. |
 | `premium_original` | Primes mensuelles par animal (7 432 lignes, 1 148 animaux). |
 
 ## Variables principales

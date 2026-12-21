@@ -1,8 +1,9 @@
-# Données (non versionnées)
+# Données
 *.xlsx
 *.xls
 *.csv
 !data/README.md
+!data/Dalma_enrichi.xlsx
 
 # Python
 __pycache__/

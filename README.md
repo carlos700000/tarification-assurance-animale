@@ -82,7 +82,8 @@ Reproductibilité assurée par `random_state=42` sur l'ensemble des splits et de
 # 1. Installer les dépendances (idéalement dans un environnement virtuel)
 pip install -r requirements.txt
 
-# 2. Placer le fichier de données dans data/ (voir data/README.md)
+# 2. Le fichier de données est déjà dans data/ (voir data/README.md)
+#    Vérifier le chemin de lecture au début du notebook si besoin.
 
 # 3. Ouvrir le notebook
 jupyter notebook tarification_sinistralite_assurance_animale.ipynb
@@ -92,7 +93,7 @@ jupyter notebook tarification_sinistralite_assurance_animale.ipynb
 
 ## Données
 
-Le jeu de données `Dalma_enrichi.xlsx` n'est pas inclus dans le dépôt (données de travail). Le format attendu et les variables sont décrits dans [`data/README.md`](data/README.md).
+Le jeu de données `Dalma_enrichi.xlsx` est inclus dans [`data/`](data/). Il contient les sinistres enrichis, les primes, un dictionnaire des variables et le racier des races. Le détail du format est décrit dans [`data/README.md`](data/README.md).
 
 ## Bibliographie
 
