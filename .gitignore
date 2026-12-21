@@ -1,0 +1,21 @@
+# Données (non versionnées)
+*.xlsx
+*.xls
+*.csv
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Modèles sérialisés
+*.pkl
+*.joblib
+
+# Système
+.DS_Store
+Thumbs.db
